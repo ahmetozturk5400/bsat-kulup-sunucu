@@ -1,0 +1,2 @@
+drwxrwxr-x 2 ahmet kulup 4096 Dec  3 16:35 /srv/kulup
+kulup:x:1002:ahmet
